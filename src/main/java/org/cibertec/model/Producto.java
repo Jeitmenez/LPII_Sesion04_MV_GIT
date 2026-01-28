@@ -50,4 +50,4 @@ public class Producto implements Serializable {
     
     // La imagen se corta aquí, pero los imports sugieren
     // campos para precio, stock y relaciones ManyToOne.
-}
+}// Registro finalizado correctamente.
